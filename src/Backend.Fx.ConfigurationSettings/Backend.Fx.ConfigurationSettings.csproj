@@ -13,7 +13,7 @@
     <PackageReference Include="JetBrains.Annotations" Version="2026.2.0" PrivateAssets="All" />
     <PackageReference
       Include="Microsoft.Extensions.DependencyInjection.Abstractions"
-      Version="10.0.15"
+      Version="11.0.1"
     />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.15" />
     <PackageReference
